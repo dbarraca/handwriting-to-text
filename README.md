@@ -1,1 +1,1 @@
-# handwriting-to-text
+Handwriting to Text
